@@ -14,7 +14,7 @@ export default function Home() {
             </p>
           </div>
           <span className="hidden shrink-0 rounded-full border border-border px-2.5 py-1 font-mono text-xs text-muted-foreground sm:inline-block">
-            RAG · gpt-6-luna
+            RAG · gpt-5-nano
           </span>
         </div>
       </header>
